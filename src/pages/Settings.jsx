@@ -328,7 +328,7 @@ export default function Settings() {
           <div className="flex sm:justify-end">
             <Button
   as="a"
-  href={WINDOWS_INSTALLER_URL}
+  href={'https://github.com/Mustafa-Wahid/Namaz-App/releases/download/v1.00.0/Salah-Shutdown-Setup.exe'}
   download="Salah-Shutdown-Setup.exe"
   size="sm"
   variant="outline"
@@ -336,17 +336,6 @@ export default function Settings() {
 >
   Get Windows app
 </Button>
-
-            {/* <Button
-              as="a"
-              href={windowsApp}
-              download="Salah-Shutdown-Windows.zip"
-              size="sm"
-              variant="outline"
-              icon={Monitor}
-            >
-              Get Windows app
-            </Button> */}
           </div>
         </SettingRow>
       </SettingsSection>
