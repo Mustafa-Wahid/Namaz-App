@@ -95,13 +95,13 @@
   "build": {
     "appId": "com.salahshutdown.app",
     "productName": "Salah Shutdown",
-    "files": [
-      "electron/**/*",
-      "public/**/*",
-      ".output/public/**/*",
-      "dist/**/*",
-      "package.json"
-    ],
+   "files": [
+  "electron/**/*",
+  "public/**/*",
+  ".output/**/*",
+  "dist/**/*",
+  "package.json"
+],
     "directories": {
       "output": "release"
     },
@@ -123,3 +123,4 @@
   "description": "Prayer-aware automatic Windows shutdown companion",
   "author": "Salah Shutdown"
 }
+
